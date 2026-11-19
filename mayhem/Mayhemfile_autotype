@@ -1,0 +1,13 @@
+project: savantenvs/keepassxc
+target: autotype
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/autotype/testsuite
+
+cmds:
+  - cmd: /mayhem/build-fuzz/mayhem-bin/fuzz_autotype
+    libfuzzer: true
+    timeout: 30
+    env:
+      QT_QPA_PLATFORM: offscreen

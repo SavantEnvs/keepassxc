@@ -1,0 +1,1 @@
+{T-CONV:/{USERNAME}/base64/}{T-CONV:/{USERNAME}/HEX/}{T-CONV:/{URL}/URI/}{T-CONV:/{S:attr}/URI-DEC/}
