@@ -1,0 +1,1 @@
+{T-REPLACE-RX:/{USERNAME}/(User)/$1Pass/}
